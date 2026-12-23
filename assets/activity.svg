@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="316" viewBox="0 0 760 316" role="img" aria-label="Monthly commits. 2026-01 (0), 2026-02 (0), 2026-03 (0), 2026-04 (0), 2026-05 (3), 2026-06 (5), 2026-07 (9), 2026-08 (2), 2026-09 (50), 2026-10 (21), 2026-11 (18), 2026-12 (0)">
-<title>Monthly commits. 2026-01 (0), 2026-02 (0), 2026-03 (0), 2026-04 (0), 2026-05 (3), 2026-06 (5), 2026-07 (9), 2026-08 (2), 2026-09 (50), 2026-10 (21), 2026-11 (18), 2026-12 (0)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="316" viewBox="0 0 760 316" role="img" aria-label="Monthly commits. 2026-01 (0), 2026-02 (0), 2026-03 (0), 2026-04 (0), 2026-05 (3), 2026-06 (5), 2026-07 (9), 2026-08 (2), 2026-09 (50), 2026-10 (21), 2026-11 (18), 2026-12 (1)">
+<title>Monthly commits. 2026-01 (0), 2026-02 (0), 2026-03 (0), 2026-04 (0), 2026-05 (3), 2026-06 (5), 2026-07 (9), 2026-08 (2), 2026-09 (50), 2026-10 (21), 2026-11 (18), 2026-12 (1)</title>
 <style>
 text {font-family:Arial,Helvetica,sans-serif;fill:#f3f6ff}
 .label {font-size:27px;fill:#c3cfe3}
@@ -39,6 +39,7 @@ text {font-family:Arial,Helvetica,sans-serif;fill:#f3f6ff}
 <rect x="623.0" y="193" width="32" height="43" rx="3" fill="#8ac7ff"/>
 <text x="639.0" y="182" text-anchor="middle" font-size="23">18</text>
 <text x="639.0" y="279" class="month">Nov</text>
-<rect x="680.5" y="232" width="32" height="4" rx="3" fill="#3d4c63"/>
+<rect x="680.5" y="232" width="32" height="4" rx="3" fill="#8ac7ff"/>
+<text x="696.5" y="221" text-anchor="middle" font-size="23">1</text>
 <text x="696.5" y="279" class="month">Dec</text>
 </svg>
