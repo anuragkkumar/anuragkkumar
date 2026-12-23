@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="316" viewBox="0 0 760 316" role="img" aria-label="Monthly commits. 2026-01 (0), 2026-02 (0), 2026-03 (0), 2026-04 (0), 2026-05 (3), 2026-06 (5), 2026-07 (9), 2026-08 (2), 2026-09 (50), 2026-10 (21), 2026-11 (18), 2026-12 (0)">
+<title>Monthly commits. 2026-01 (0), 2026-02 (0), 2026-03 (0), 2026-04 (0), 2026-05 (3), 2026-06 (5), 2026-07 (9), 2026-08 (2), 2026-09 (50), 2026-10 (21), 2026-11 (18), 2026-12 (0)</title>
+<style>
+text {font-family:Arial,Helvetica,sans-serif;fill:#f3f6ff}
+.label {font-size:27px;fill:#c3cfe3}
+.value {font-size:54px;font-weight:700;letter-spacing:-1.5px}
+.month {font-size:21px;fill:#bfcee6;text-anchor:middle}
+</style>
+<rect x="1" y="1" width="758" height="314" rx="23" fill="#101625" stroke="#303d54" stroke-width="2"/>
+<text x="38" y="57" font-size="32" font-weight="bold">Monthly commits</text>
+<text x="720" y="56" text-anchor="end" class="label">Jan 2026 – Dec 2026</text>
+<path d="M35 156H725M35 236H725" stroke="#334056" stroke-dasharray="6 6" stroke-width="2"/>
+<rect x="48.0" y="232" width="32" height="4" rx="3" fill="#3d4c63"/>
+<text x="64.0" y="279" class="month">Jan</text>
+<rect x="105.5" y="232" width="32" height="4" rx="3" fill="#3d4c63"/>
+<text x="121.5" y="279" class="month">Feb</text>
+<rect x="163.0" y="232" width="32" height="4" rx="3" fill="#3d4c63"/>
+<text x="179.0" y="279" class="month">Mar</text>
+<rect x="220.5" y="232" width="32" height="4" rx="3" fill="#3d4c63"/>
+<text x="236.5" y="279" class="month">Apr</text>
+<rect x="278.0" y="229" width="32" height="7" rx="3" fill="#8ac7ff"/>
+<text x="294.0" y="218" text-anchor="middle" font-size="23">3</text>
+<text x="294.0" y="279" class="month">May</text>
+<rect x="335.5" y="224" width="32" height="12" rx="3" fill="#8ac7ff"/>
+<text x="351.5" y="213" text-anchor="middle" font-size="23">5</text>
+<text x="351.5" y="279" class="month">Jun</text>
+<rect x="393.0" y="215" width="32" height="21" rx="3" fill="#8ac7ff"/>
+<text x="409.0" y="204" text-anchor="middle" font-size="23">9</text>
+<text x="409.0" y="279" class="month">Jul</text>
+<rect x="450.5" y="231" width="32" height="5" rx="3" fill="#8ac7ff"/>
+<text x="466.5" y="220" text-anchor="middle" font-size="23">2</text>
+<text x="466.5" y="279" class="month">Aug</text>
+<rect x="508.0" y="117" width="32" height="119" rx="3" fill="#ffb67d"/>
+<text x="524.0" y="106" text-anchor="middle" font-size="23">50</text>
+<text x="524.0" y="279" class="month">Sep</text>
+<rect x="565.5" y="186" width="32" height="50" rx="3" fill="#8ac7ff"/>
+<text x="581.5" y="175" text-anchor="middle" font-size="23">21</text>
+<text x="581.5" y="279" class="month">Oct</text>
+<rect x="623.0" y="193" width="32" height="43" rx="3" fill="#8ac7ff"/>
+<text x="639.0" y="182" text-anchor="middle" font-size="23">18</text>
+<text x="639.0" y="279" class="month">Nov</text>
+<rect x="680.5" y="232" width="32" height="4" rx="3" fill="#3d4c63"/>
+<text x="696.5" y="279" class="month">Dec</text>
+</svg>

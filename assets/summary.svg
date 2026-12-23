@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="316" viewBox="0 0 760 316" role="img" aria-label="10 public non-fork repositories, 8 stars, 108 commits on 21 days in 12 calendar months">
+<title>10 public non-fork repositories, 8 stars, 108 commits on 21 days in 12 calendar months</title>
+<style>
+text {font-family:Arial,Helvetica,sans-serif;fill:#f3f6ff}
+.label {font-size:27px;fill:#c3cfe3}
+.value {font-size:54px;font-weight:700;letter-spacing:-1.5px}
+.month {font-size:21px;fill:#bfcee6;text-anchor:middle}
+</style>
+<rect x="1" y="1" width="758" height="314" rx="23" fill="#101625" stroke="#303d54" stroke-width="2"/>
+<path d="M380 40v236M42 158h676" stroke="#303d54" stroke-width="2"/>
+<text x="42" y="80" class="value" style="fill:#8ac7ff">10</text>
+<text x="42" y="121" class="label">Public repos</text>
+<text x="420" y="80" class="value" style="fill:#ffb67d">8</text>
+<text x="420" y="121" class="label">Stars earned</text>
+<text x="42" y="222" class="value" style="fill:#cbb4ff">108</text>
+<text x="42" y="263" class="label">Commits</text>
+<text x="420" y="222" class="value" style="fill:#7eeecf">21</text>
+<text x="420" y="263" class="label">Active days</text>
+</svg>
