@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
     paths:
+      - README.md
       - scripts/profile_stats.py
       - .github/workflows/profile-stats.yml
 
